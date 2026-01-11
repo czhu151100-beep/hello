@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>现代化响应式网站</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', 'Microsoft YaHei', sans-serif; }
+        .smooth-scroll { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 smooth-scroll">
+
+    <!-- 导航栏 -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white">
+                        <i class="fas fa-bolt text-xl"></i>
+                    </div>
+                    <span class="font-bold text-xl tracking-tight">星核科技</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-gray-600 hover:text-blue-600 px-3 py-2 transition-colors">首页</a>
+                        <a href="#services" class="text-gray-600 hover:text-blue-600 px-3 py-2 transition-colors">服务</a>
+                        <a href="#about" class="text-gray-600 hover:text-blue-600 px-3 py-2 transition-colors">关于</a>
+                        <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition-all shadow-md">联系我们</a>
+                    </div>
+                </div>
+                <!-- 移动端菜单按钮 -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- 移动端下拉菜单 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 py-4 space-y-2">
+            <a href="#home" class="block text-gray-600 py-2">首页</a>
+            <a href="#services" class="block text-gray-600 py-2">服务</a>
+            <a href="#about" class="block text-gray-600 py-2">关于</a>
+            <a href="#contact" class="block text-blue-600 font-bold py-2">联系我们</a>
+        </div>
+    </nav>
+
+    <!-- 英雄横幅区 -->
+    <section id="home" class="pt-32 pb-20 lg:pt-48 lg:pb-32 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
+                用创新驱动 <span class="text-blue-600">数字化转型</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
+                我们致力于提供最前沿的互联网解决方案，帮助企业在数字时代脱颖而出。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#services" class="px-8 py-4 bg-blue-600 text-white rounded-xl font-semibold shadow-lg hover:bg-blue-700 transition-all">立即开始</a>
+                <a href="#about" class="px-8 py-4 bg-white text-gray-700 border border-gray-200 rounded-xl font-semibold hover:bg-gray-50 transition-all">了解更多</a>
+            </div>
+            <div class="mt-16 relative">
+                <div class="absolute inset-0 bg-blue-400 blur-3xl opacity-10 rounded-full"></div>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Dashboard Preview" class="relative rounded-2xl shadow-2xl border border-gray-100 mx-auto max-w-full h-auto" onerror="this.src='https://via.placeholder.com/1200x600?text=Product+Preview'">
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务板块 -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">我们的服务</h2>
+                <div class="w-20 h-1.5 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 服务卡片 1 -->
+                <div class="p-8 bg-gray-50 rounded-2xl hover:shadow-xl transition-shadow border border-transparent hover:border-blue-100 group">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <i class="fas fa-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">定制开发</h3>
+                    <p class="text-gray-600">根据您的业务需求，量身定制高性能、可扩展的 Web 和移动端应用程序。</p>
+                </div>
+                <!-- 服务卡片 2 -->
+                <div class="p-8 bg-gray-50 rounded-2xl hover:shadow-xl transition-shadow border border-transparent hover:border-blue-100 group">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <i class="fas fa-paint-brush text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">UI/UX 设计</h3>
+                    <p class="text-gray-600">以用户为中心的设计理念，打造直观、美观且极具吸引力的用户交互体验。</p>
+                </div>
+                <!-- 服务卡片 3 -->
+                <div class="p-8 bg-gray-50 rounded-2xl hover:shadow-xl transition-shadow border border-transparent hover:border-blue-100 group">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <i class="fas fa-chart-line text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">营销增长</h3>
+                    <p class="text-gray-600">通过数据驱动的营销策略和 SEO 优化，显著提升您的线上曝光率与转化率。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-blue-600 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-10 md:p-16 text-white">
+                    <h2 class="text-3xl font-bold mb-6">准备好开启新项目了吗？</h2>
+                    <p class="text-blue-100 mb-8">请填写右侧表单，我们的团队将在 24 小时内与您取得联系，共同探讨合作可能。</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-envelope opacity-70"></i>
+                            <span>contact@starcore.tech</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-phone opacity-70"></i>
+                            <span>+86 (010) 8888-6666</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-white p-10 md:p-16">
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">姓名</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">邮箱地址</label>
+                            <input type="email" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">您的留言</label>
+                            <textarea rows="4" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-all"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition-all shadow-lg active:transform active:scale-[0.98]">
+                            提交申请
+                        </button>
+                    </form>
+                    <div id="successMsg" class="hidden mt-4 p-4 bg-green-50 text-green-700 rounded-lg text-center border border-green-100">
+                        <i class="fas fa-check-circle mr-2"></i> 感谢您的留言！我们会尽快联系您。
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <span class="font-bold text-lg tracking-tight">星核科技</span>
+            </div>
+            <div class="flex gap-6 text-gray-400">
+                <a href="#" class="hover:text-white transition-colors"><i class="fab fa-wechat text-xl"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fab fa-weibo text-xl"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+            </div>
+            <div class="text-gray-500 text-sm text-center md:text-right">
+                © 2024 星核科技. 保留所有权利。<br>
+                <span class="text-xs">京ICP备12345678号</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 移动端菜单切换
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md', 'py-1');
+                nav.classList.remove('bg-white/80');
+                nav.classList.add('bg-white/95');
+            } else {
+                nav.classList.remove('shadow-md', 'py-1');
+                nav.classList.add('bg-white/80');
+            }
+        });
+
+        // 表单提交模拟
+        const form = document.getElementById('contactForm');
+        const successMsg = document.getElementById('successMsg');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            form.classList.add('hidden');
+            successMsg.classList.remove('hidden');
+            
+            // 3秒后恢复
+            setTimeout(() => {
+                form.reset();
+                form.classList.remove('hidden');
+                successMsg.classList.add('hidden');
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
